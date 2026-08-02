@@ -5,11 +5,11 @@ import (
 	"net/http"
 )
 
-func hello(w http.ResponseWriter, r *http.Request){
-	fmt.Fprintln(w,"hello world")
+func hello(w http.ResponseWriter, r *http.Request) {
+	fmt.Fprintln(w, "hello wangsa")
 }
 
-func main(){
+func main() {
 	http.HandleFunc("/", hello)
 
 	fmt.Println("Server running on :8080")
